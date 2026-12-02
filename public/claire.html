@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claire is 50</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14101e;--ink2:#1f1830;--paper:#fff8ec;--pink:#ff4d6d;--sun:#ffd23f;--teal:#2ec4b6;--violet:#8b5cf6;
+--display:'Anton',Impact,'Arial Narrow Bold',sans-serif;--hand:'Caveat','Segoe Script',cursive;--body:'DM Sans',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--body);line-height:1.5;overflow-x:hidden}
+section{padding:90px 6vw;position:relative}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;margin:0;line-height:.9;letter-spacing:.01em}
+.kick{font-family:var(--hand);font-size:1.8rem;color:var(--sun);margin:0 0 10px}
+h2{font-size:clamp(3rem,11vw,8rem)}
+.wrap{max-width:1150px;margin:0 auto}
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;
+background:radial-gradient(circle at 80% 20%,#ff4d6d55,transparent 45%),radial-gradient(circle at 10% 90%,#8b5cf655,transparent 50%),var(--ink)}
+.hero .big{font-size:clamp(5rem,27vw,22rem);color:var(--pink);-webkit-text-stroke:0;text-shadow:6px 6px 0 var(--sun)}
+.hero .fifty{font-size:clamp(9rem,48vw,36rem);line-height:.78;color:transparent;-webkit-text-stroke:3px var(--paper);margin-left:-.02em}
+.hero p{max-width:34ch;font-size:1.15rem}
+.marquee{background:var(--sun);color:var(--ink);overflow:hidden;white-space:nowrap;font-family:var(--display);font-size:2rem;padding:10px 0;transform:rotate(-1.2deg);margin:26px -6vw 0;width:calc(100% + 12vw)}
+.marquee span{display:inline-block;animation:mq 28s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:40px}
+.card{background:var(--ink2);border:2px solid #ffffff22;padding:24px;border-radius:6px;transition:transform .25s}
+.card:hover{transform:translateY(-6px) rotate(-.6deg)}
+.card .n{font-family:var(--display);font-size:3.4rem;color:var(--pink);line-height:1}
+.card h3{font-size:1.5rem;margin:6px 0 8px;color:var(--sun)}
+.card p{margin:0;opacity:.85;font-size:.98rem}
+.card.c2 .n{color:var(--teal)}.card.c3 .n{color:var(--violet)}
+.day{background:var(--pink);color:var(--ink)}
+.day h2{color:var(--ink)}
+.day .kick{color:var(--paper)}
+.day .facts .card{background:var(--ink);color:var(--paper)}
+.tag{display:inline-block;background:var(--ink);color:var(--sun);font-family:var(--display);padding:4px 12px;font-size:1.1rem;margin-bottom:10px}
+.note{margin-top:26px;font-size:.9rem;opacity:.8}
+/* wall */
+.wall{background:#2a2038 repeating-linear-gradient(45deg,#ffffff06 0 14px,transparent 14px 28px)}
+.pols{display:flex;flex-wrap:wrap;gap:34px 26px;justify-content:center;margin-top:50px}
+.pol{width:min(260px,78vw);background:#fff;padding:12px 12px 18px;box-shadow:0 14px 30px #0008;transform:rotate(var(--r));transition:transform .3s;cursor:pointer;position:relative;color:#222}
+.pol:hover{transform:rotate(0) scale(1.06);z-index:3}
+.pol::before{content:"";position:absolute;top:-14px;left:50%;width:90px;height:26px;margin-left:-45px;background:#ffd23fcc;transform:rotate(-3deg)}
+.ph{aspect-ratio:1;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--display);font-size:1.3rem;color:#fff;text-transform:uppercase;padding:10px}
+.pol figcaption{font-family:var(--hand);font-size:1.7rem;text-align:center;margin-top:10px;line-height:1.05}
+.pol input{display:none}
+.video{margin:70px auto 0;max-width:860px;background:#fff;padding:14px 14px 40px;transform:rotate(-1deg);box-shadow:0 18px 40px #000a;color:#222}
+.vbox{aspect-ratio:16/9;background:#111;display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--paper);text-align:center;cursor:pointer;overflow:hidden}
+.vbox video{width:100%;height:100%;object-fit:contain}
+.vbox b{font-family:var(--display);font-size:2.4rem;text-transform:uppercase}
+.video .cap{font-family:var(--hand);font-size:2rem;text-align:center;margin-top:14px}
+/* gift */
+.gift{text-align:center;background:radial-gradient(circle at 50% 70%,#8b5cf655,transparent 60%),var(--ink)}
+.stage{position:relative;width:min(320px,80vw);height:340px;margin:50px auto 0}
+.box{position:absolute;bottom:0;left:0;right:0;height:200px;background:var(--pink);border:0;cursor:pointer;padding:0;border-radius:0 0 8px 8px;box-shadow:0 20px 40px #0009}
+.box::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:46px;margin-left:-23px;background:var(--sun)}
+.lid{position:absolute;left:-8px;right:-8px;bottom:190px;height:62px;background:#ff7a93;border:0;transform-origin:left bottom;transition:transform .8s cubic-bezier(.3,1.4,.5,1);z-index:4;cursor:pointer;padding:0}
+.lid::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:46px;margin-left:-23px;background:var(--sun)}
+.lid::before{content:"✦";position:absolute;left:50%;top:-34px;transform:translateX(-50%);font-size:3.4rem;color:var(--sun);z-index:2;line-height:1}
+.stage.open .lid{transform:translate(-160px,130px) rotate(-115deg);opacity:.9;z-index:1}
+.hint{font-family:var(--hand);font-size:1.9rem;color:var(--sun);margin-top:26px}
+.voucher{position:absolute;left:50%;bottom:30px;width:min(480px,92vw);margin-left:calc(min(480px,92vw)/-2);background:var(--paper);color:var(--ink);transform:translateY(0) scale(.5);opacity:0;transition:all 1s .35s cubic-bezier(.2,1.2,.4,1);z-index:2;display:flex;text-align:left;border-radius:8px;overflow:hidden;box-shadow:0 20px 50px #000a;pointer-events:none}
+.stage.open .voucher{transform:translateY(-190px) scale(1);opacity:1;pointer-events:auto;z-index:5}
+.vmain{flex:1;padding:20px 22px;border-right:3px dashed #14101e55}
+.vmain .tag{background:var(--pink);color:var(--ink)}
+.vmain h3{font-size:clamp(2.2rem,9vw,3.6rem);color:var(--ink)}
+.vmain h3 em{font-style:normal;color:var(--pink)}
+.vmain p{margin:8px 0 0;font-size:.9rem}
+.vstub{width:84px;background:var(--sun);display:flex;align-items:center;justify-content:center;font-family:var(--display);writing-mode:vertical-rl;font-size:1.3rem;letter-spacing:.1em}
+.after{margin-top:calc(190px + 30px);min-height:0;transition:margin .6s}
+.conf{position:absolute;left:50%;top:40%;width:10px;height:16px;opacity:0;pointer-events:none;z-index:6}
+.stage.open .conf{animation:pop 1.6s ease-out forwards}
+@keyframes pop{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--a))}}
+footer{padding:60px 6vw 80px;text-align:center}
+footer h2{font-size:clamp(2.5rem,9vw,6rem);color:var(--sun)}
+footer p{opacity:.8}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kick">Friday 3 December 1976 → Thursday 3 December 2026</p>
+    <h1 class="big">Claire</h1>
+    <h1 class="fifty">50</h1>
+    <p>Half a century of being brilliant. This page is for you. Scroll down: there’s a year to rewind, a wall of our best moments, and a box with your name on it.</p>
+    <div class="marquee"><span id="mq"></span></div>
+  </div>
+</section>
+
+<section id="year">
+  <div class="wrap">
+    <p class="kick">Rewind</p>
+    <h2>1976:<br>What a year<br>to arrive</h2>
+    <div class="facts">
+      <div class="card"><div class="n">01</div><h3>The Great Heatwave</h3><p>Britain baked through a record-breaking summer drought. A Minister for Drought was appointed, then it promptly rained.</p></div>
+      <div class="card c2"><div class="n">02</div><h3>A perfect 10</h3><p>At the Montreal Olympics, 14-year-old Nadia Comăneci scored the first ever perfect 10 in gymnastics.</p></div>
+      <div class="card c3"><div class="n">03</div><h3>Apple is born</h3><p>On 1 April, Steve Jobs, Steve Wozniak and Ronald Wayne founded Apple in a California garage.</p></div>
+      <div class="card"><div class="n">04</div><h3>Supersonic</h3><p>Concorde began passenger flights on 21 January, with London and Paris to Bahrain and Rio soon after.</p></div>
+      <div class="card c2"><div class="n">05</div><h3>Number ones</h3><p>Queen’s “Bohemian Rhapsody” opened the year on top. ABBA scored with “Mamma Mia”, “Fernando” and “Dancing Queen”. Brotherhood of Man’s “Save Your Kisses for Me” was the year’s best seller.</p></div>
+      <div class="card c3"><div class="n">06</div><h3>On the big screen</h3><p>Rocky, Taxi Driver, The Omen, Carrie and All the President’s Men all landed in 1976.</p></div>
+      <div class="card"><div class="n">07</div><h3>New Prime Minister</h3><p>Harold Wilson resigned and James Callaghan moved into Number 10 on 5 April.</p></div>
+      <div class="card c2"><div class="n">08</div><h3>Mars calling</h3><p>NASA’s Viking 1 touched down on Mars on 20 July, sending home the first photos from the surface.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="day" id="day">
+  <div class="wrap">
+    <p class="kick">The big one</p>
+    <h2>Friday<br>3 December<br>1976</h2>
+    <div class="facts">
+      <div class="card"><span class="tag">Day of the week</span><h3>It was a Friday</h3><p>The 338th day of a leap year. A very good day to be born.</p></div>
+      <div class="card"><span class="tag">UK charts</span><h3>Showaddywaddy</h3><p>“Under the Moon of Love” was going to the top, hitting number one the very next day and staying there for three weeks.</p></div>
+      <div class="card"><span class="tag">UK charts</span><h3>Chicago</h3><p>“If You Leave Me Now” was the reigning UK number one single on the day Claire was born, finishing a three-week run at the top.</p></div>
+      <div class="card"><span class="tag">US charts</span><h3>Rod Stewart</h3><p>“Tonight’s the Night (Gonna Be Alright)” was topping the American singles chart.</p></div>
+      <div class="card"><span class="tag">In cinemas</span><h3>Rocky</h3><p>Sylvester Stallone’s underdog classic was in cinemas, on its way to Best Picture.</p></div>
+      <div class="card"><span class="tag">Music history</span><h3>Anarchy in the UK</h3><p>Just two days after their notorious TV interview, the Sex Pistols kicked off their Anarchy tour.</p></div>
+      <div class="card"><span class="tag">Reggae history</span><h3>Bob Marley</h3><p>Marley survived an attack at his Kingston home and still played the Smile Jamaica concert two days later.</p></div>
+      <div class="card"><span class="tag">Ireland</span><h3>New President</h3><p>Patrick Hillery was inaugurated as the sixth President of Ireland.</p></div>
+      <div class="card"><span class="tag">Born that week</span><h3>Fellow December babies</h3><p>Actor Dominic Monaghan (Lord of the Rings) arrived on 8 December 1976, and footballer John Terry on 7 December.</p></div>
+    </div>
+    <p class="note">Born the same day as: <b>(add a name here before you share)</b></p>
+  </div>
+</section>
+
+<section class="wall" id="wall">
+  <div class="wrap">
+    <p class="kick">Our story so far</p>
+    <h2>The<br>wall of<br>us</h2>
+    <p class="note" style="opacity:.8">Tap a polaroid to add a photo. Edit the captions in the page to match your memories.</p>
+    <div class="pols" id="pols"></div>
+    <div class="video">
+      <label class="vbox" id="vbox"><b>Our video</b><span>Tap to add your video</span>
+        <input type="file" accept="video/*" id="vin" hidden></label>
+      <div class="cap">Press play on us ▶</div>
+    </div>
+  </div>
+</section>
+
+<section class="gift" id="gift">
+  <div class="wrap">
+    <p class="kick">One more thing…</p>
+    <h2>Open<br>me</h2>
+    <div class="stage" id="stage">
+      <div class="voucher">
+        <div class="vmain"><span class="tag">Your gift</span><h3>Derren Brown:<br><em>Human</em></h3>
+          <p>A night of mind-bending magic, just for you.<br><b>DateL 4th Dec at 7:30pm &amp; venue: Apollo Theatre</b> </p></div>
+        <div class="vstub">ADMIT CLAIRE</div>
+      </div>
+      <button class="box" id="box" aria-label="Open the gift"></button>
+      <button class="lid" id="lid" aria-label="Open the gift"></button>
+    </div>
+    <div class="hint" id="hint">Tap the box</div>
+    <div class="after"></div>
+  </div>
+</section>
+
+<footer>
+  <h2>Happy 50th,<br>Claire</h2>
+  <p>With all my love ♥</p>
+</footer>
+
+<script>
+// ===== Edit these =====
+var MEMORIES=[
+ {t:"The day we met",c:"Where it all began",g:"#ff4d6d,#ffd23f",img:""},
+ {t:"Our first holiday",c:"Sun, sea and us",g:"#2ec4b6,#14101e",img:""},
+ {t:"That night out",c:"Never to be repeated",g:"#8b5cf6,#ff4d6d",img:""},
+ {t:"Home together",c:"My favourite place",g:"#ffd23f,#ff4d6d",img:""},
+ {t:"Adventure time",c:"Always up for it",g:"#2ec4b6,#8b5cf6",img:""},
+ {t:"Just us",c:"Perfect, as always",g:"#ff4d6d,#8b5cf6",img:""}
+];
+var VIDEO_SRC=""; // e.g. "videos/claire-50.mp4"
+// ======================
+function $(i){return document.getElementById(i)}
+var rot=[-5,3,-2,5,-4,2];
+$('pols').innerHTML=MEMORIES.map(function(m,i){
+ var bg=m.img?'url('+m.img+')':'linear-gradient(135deg,'+m.g+')';
+ var txt=m.img?'':m.t+'<br>＋ add photo';
+ return '<figure class="pol" style="--r:'+rot[i%6]+'deg;margin:0"><label><div class="ph" style="background-image:'+bg+'">'+txt+'</div><input type="file" accept="image/*"></label><figcaption>'+m.c+'</figcaption></figure>';
+}).join('');
+document.querySelectorAll('.pol input').forEach(function(inp){
+ inp.addEventListener('change',function(){
+  var f=inp.files[0];if(!f)return;
+  var ph=inp.parentNode.querySelector('.ph');
+  ph.style.backgroundImage='url('+URL.createObjectURL(f)+')';ph.textContent='';
+ });
+});
+function setVideo(src){
+ var v=document.createElement('video');
+ v.src=src;
+ v.controls=true;
+ v.playsInline=true;
+ v.preload='metadata';
+ $('vbox').innerHTML='';
+ $('vbox').appendChild(v);
+ $('vbox').style.cursor='default';
+}
+if(VIDEO_SRC){setVideo(VIDEO_SRC);}
+$('vin').addEventListener('change',function(e){
+ var f=e.target.files[0];if(!f)return;
+ setVideo(URL.createObjectURL(f));
+});
+var words=['HAPPY 50TH CLAIRE','BORN 1976','FIFTY &amp; FABULOUS','3 DECEMBER'];
+$('mq').innerHTML=(words.join(' ✦ ')+' ✦ ').repeat(8);
+function openGift(){
+ var s=$('stage');if(s.classList.contains('open'))return;
+ var cols=['#ff4d6d','#ffd23f','#2ec4b6','#8b5cf6','#fff8ec'];
+ for(var i=0;i<40;i++){var c=document.createElement('i');c.className='conf';
+  c.style.background=cols[i%5];
+  c.style.setProperty('--x',(Math.random()*500-250)+'px');
+  c.style.setProperty('--y',(Math.random()*-320-40)+'px');
+  c.style.setProperty('--a',(Math.random()*720)+'deg');
+  s.appendChild(c);}
+ s.classList.add('open');$('hint').textContent='Happy birthday, Claire ♥';
+}
+$('box').onclick=openGift;$('lid').onclick=openGift;
+</script>
+</body>
+</html>
